@@ -1,4 +1,4 @@
-# Nail Lee portfolio
+# Min Li portfolio
 
 Public website build snapshot. Contains only reviewed display content, B web media copies, font subsets and the approved original portrait and résumé.
 
